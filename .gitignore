@@ -1,0 +1,29 @@
+# Local inputs and outputs
+/data/
+/results/
+/outputs/
+*.mat
+*.xls
+*.xlsx
+*.csv
+*.zip
+*.rar
+*.7z
+*.pdf
+*.log
+
+# MATLAB editor, build products and local settings
+*.asv
+*.m~
+*.mex*
+*.p
+*.slxc
+slprj/
+codegen/
+resources/project/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+GITHUB_UPLOAD_GUIDE_zh.md
